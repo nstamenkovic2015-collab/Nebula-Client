@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fakeclient",
+  "version": "1.0.0",
+  "name": "Fake Client (prank)",
+  "description": "Prank: Right Shift opens a fake hack-client menu. Clicking does nothing.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/fakeclient/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.fakeclient.FakeClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
